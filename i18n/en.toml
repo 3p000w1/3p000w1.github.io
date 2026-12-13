@@ -1,0 +1,20 @@
+[readMore]
+other = "Read more"
+
+[recentPosts]
+other = "Recent posts"
+
+[allPosts]
+other = "All posts"
+
+[noPosts]
+other = "No posts yet."
+
+[readIn]
+other = "Read in"
+
+[newer]
+other = "Newer"
+
+[older]
+other = "Older"

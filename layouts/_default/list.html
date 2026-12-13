@@ -1,0 +1,15 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ with .Content }}<div class="intro">{{ . }}</div>{{ end }}
+{{ $paginator := .Paginate .RegularPagesRecursive }}
+{{ if $paginator.Pages }}
+<ul class="post-list">
+  {{ range $paginator.Pages }}
+  {{ partial "post-item.html" . }}
+  {{ end }}
+</ul>
+{{ partial "pager.html" $paginator }}
+{{ else }}
+<p>{{ i18n "noPosts" }}</p>
+{{ end }}
+{{ end }}

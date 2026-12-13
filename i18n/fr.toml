@@ -1,0 +1,20 @@
+[readMore]
+other = "Lire la suite"
+
+[recentPosts]
+other = "Articles récents"
+
+[allPosts]
+other = "Tous les articles"
+
+[noPosts]
+other = "Aucun article pour l'instant."
+
+[readIn]
+other = "Lire en"
+
+[newer]
+other = "Plus récents"
+
+[older]
+other = "Plus anciens"
