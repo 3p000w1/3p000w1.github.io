@@ -1,0 +1,54 @@
+# Replace USERNAME with your GitHub username.
+baseURL = "https://3p000w1.github.io/"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+
+[taxonomies]
+  tag = "tags"
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  author = "nat"
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[markup.highlight]
+  noClasses = false
+  style = "github"
+
+[languages]
+  [languages.en]
+    label = "English"
+    weight = 1
+    contentDir = "content/en"
+    title = "Lab Notes"
+    [languages.en.params]
+      description = "Home lab, networking and security write-ups."
+    [[languages.en.menus.main]]
+      name = "Posts"
+      pageRef = "/posts"
+      weight = 1
+    [[languages.en.menus.main]]
+      name = "About"
+      pageRef = "/about"
+      weight = 2
+
+  [languages.fr]
+    label = "Français"
+    weight = 2
+    contentDir = "content/fr"
+    title = "Notes de labo"
+    [languages.fr.params]
+      description = "Comptes rendus de labo maison, réseautique et sécurité."
+    [[languages.fr.menus.main]]
+      name = "Articles"
+      pageRef = "/posts"
+      weight = 1
+    [[languages.fr.menus.main]]
+      name = "À propos"
+      pageRef = "/about"
+      weight = 2
