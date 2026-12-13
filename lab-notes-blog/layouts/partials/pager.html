@@ -1,6 +1,0 @@
-{{ if gt .TotalPages 1 }}
-<nav class="pager">
-  {{ with .Prev }}<a href="{{ .URL }}">← {{ i18n "newer" }}</a>{{ end }}
-  {{ with .Next }}<a href="{{ .URL }}">{{ i18n "older" }} →</a>{{ end }}
-</nav>
-{{ end }}

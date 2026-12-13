@@ -1,5 +1,0 @@
-<li class="post-item">
-  <a class="post-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
-  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_medium" }}</time>
-  {{ with .Description }}<p class="post-summary">{{ . }}</p>{{ end }}
-</li>
